@@ -23,4 +23,4 @@
 * Event List (admin)
 * Images Gallery (admin)
 * Export Notifications dialog (admin)
-<img width="5448" height="3001" alt="edgers" src="https://github.com/user-attachments/assets/96da0622-f043-4b5d-9155-ebc796bc2368" />
+<img alt="edgers" src="https://github.com/user-attachments/assets/96da0622-f043-4b5d-9155-ebc796bc2368" />
