@@ -1,4 +1,5 @@
 March 4, 2026
+
 Updates: 
 1. Tamu: worked on assigned user stories for adding profile. made the project and the firebase database
 2. Joseph: worked on the assigned user stories and made activity xml files
