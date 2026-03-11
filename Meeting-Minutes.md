@@ -5,7 +5,7 @@ March 11, 2026
 3. Joseph worked on assigned user stories, activity xml files, deleting profiles from firestore database, and implemented a way for Admin to remove organizers.
 
 
-TODO: finish user stories, update CRC Cards
+TODO: finish user stories, update CRC Cards, unit test cases 
 
 March 4, 2026
 
