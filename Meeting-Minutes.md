@@ -6,7 +6,17 @@ March 11, 2026
 
 
 TODO: finish user stories, update CRC Cards, unit test cases 
+1. Go on to implement the JUnit testing
+2. Go and update the feedback from part 2 (add new tasks if you do) and make the two part so far consistent
+3. Make UML for the project part 3
+4. Javadocs need to be included
+5. Update the CRC cards
+6. make sure to explicitly commit the final demo for part 3
+- Attendance: Faiyaz, Nathan, Tamu, Joseph, Tony
 
+March 7, 2026
+- We assigned tasks to members in this meeting and worked asynchronously
+- Attendance: Faiyaz, Nathan, Tamu, Joseph, Tony
 March 4, 2026
 
 Updates: 
