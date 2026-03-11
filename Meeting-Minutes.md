@@ -1,6 +1,11 @@
 March 11, 2026
 
-1. 
+1. Seyd and Tony worked on assigned user stories, events and event UI.
+2. Tamu worked on assigned user stories Firestore database, login information and test cases.
+3. Joseph worked on assigned user stories, activity xml files, deleting profiles from firestore database, and implemented a way for Admin to remove organizers.
+
+
+TODO: finish user stories, update CRC Cards
 
 March 4, 2026
 
