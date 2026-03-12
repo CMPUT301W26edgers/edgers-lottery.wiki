@@ -5,7 +5,7 @@ March 11, 2026
 3. Joseph worked on assigned user stories, activity xml files, deleting profiles from firestore database, and implemented a way for Admin to remove organizers.
 
 
-TODO: finish user stories, update CRC Cards, unit test cases 
+TODO:
 1. Go on to implement the JUnit testing
 2. Go and update the feedback from part 2 (add new tasks if you do) and make the two part so far consistent
 3. Make UML for the project part 3
