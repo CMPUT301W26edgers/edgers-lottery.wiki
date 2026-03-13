@@ -1,8 +1,8 @@
 Developed UML diagrams for all major classes and activities. The diagrams illustrate where each component connects to other parts of the system, while intentionally omitting incoming connections to maintain modularity, scalability, and improved readability.
 <img width="1055" height="242" alt="EventEntrantOrganizer" src="https://github.com/user-attachments/assets/0de5cac4-440e-42b3-8d32-01beda667fa2" />
-<img width="2124" height="405" alt="EventWaitlistTab" src="https://github.com/user-attachments/assets/85381c84-e27d-4bd5-a8ba-3deb7b182847" />
+<img alt="EventWaitlistTab" src="https://github.com/user-attachments/assets/85381c84-e27d-4bd5-a8ba-3deb7b182847" />
 <img width="2258" height="356" alt="EventDetailsOrganizer" src="https://github.com/user-attachments/assets/15b52f56-ad05-4f21-9615-f99a1d8e5034" />
-<img width="2740" height="600" alt="CreateEditEventActivity" src="https://github.com/user-attachments/assets/3643fb58-2b14-4d9a-8923-d76625aa1b0a" />
+<img alt="CreateEditEventActivity" src="https://github.com/user-attachments/assets/3643fb58-2b14-4d9a-8923-d76625aa1b0a" />
 <img width="788" height="210" alt="AdminHomeActivity" src="https://github.com/user-attachments/assets/bce449c4-dc1c-4825-9f7d-ac8de18cb92a" />
 <img width="1280" height="355" alt="ProfileActivity" src="https://github.com/user-attachments/assets/643cb310-a496-4519-9275-957048dc8927" />
 <img width="1280" height="260" alt="OrganizerListActivity" src="https://github.com/user-attachments/assets/7ae4de8f-8226-4863-8aa6-3bbb80b9d702" />
