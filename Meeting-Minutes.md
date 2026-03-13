@@ -7,6 +7,7 @@ March 13, 2026
 6. We made the UML  diagrams
 7. We redid the storyboards
 8. we finalized the Junit tests
+9. Tested our demo
 - Attendance: Faiyaz, Nathan, Tamu, Joseph, Tony, Maanas
 
 March 11, 2026
