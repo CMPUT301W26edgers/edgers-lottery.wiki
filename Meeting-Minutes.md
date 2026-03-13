@@ -3,6 +3,10 @@ March 13, 2026
 2. Addressing part 2 feedback: Tony, Tamu
 3. Writing javadocs: Maanas
 4. continue writing tests: everyone
+5. We refreshed the mockups.
+6. We made the UML  diagrams
+7. We redid the storyboards
+8. we finalized the Junit tests
 - Attendance: Faiyaz, Nathan, Tamu, Joseph, Tony, Maanas
 
 March 11, 2026
