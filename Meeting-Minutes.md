@@ -1,5 +1,9 @@
 March 13, 2026
 1. Final work session for part 3
+2. Addressing part 2 feedback: Tony, Tamu
+3. Writing javadocs: Maanas
+4. continue writing tests: everyone
+- Attendance: Faiyaz, Nathan, Tamu, Joseph, Tony, Maanas
 
 March 11, 2026
 
@@ -16,6 +20,10 @@ TODO:
 5. Update the CRC cards
 6. make sure to explicitly commit the final demo for part 3
 - Attendance: Faiyaz, Nathan, Tamu, Joseph, Tony
+
+Meeting Part 2 @ 9pm:
+- Continue Work on the app, going through pull requests and merging together
+- Attendance: Faiyaz, Nathan, Tamu, Maanas, Tony
 
 March 7, 2026
 - We assigned tasks to members in this meeting and worked asynchronously
