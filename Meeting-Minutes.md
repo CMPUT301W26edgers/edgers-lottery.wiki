@@ -1,3 +1,9 @@
+March 16, 2026
+1. Started looking at part 4
+2. Delved into how we're going to distribute work
+3. discussed how the lottery system works
+- Attendance: Nathan, Tamu, Tony, Maanas
+
 March 13, 2026
 1. Final work session for part 3
 2. Addressing part 2 feedback: Tony, Tamu
