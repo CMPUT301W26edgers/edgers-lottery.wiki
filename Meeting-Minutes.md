@@ -8,6 +8,7 @@ March 18, 2026
 7. Jay feedback: Show up to lab
 Demo for part 4 is way more formal, demo the main things about the demo, WOW factor must be in there. Way to track user story changes.
 Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
+
 March 16, 2026
 1. Started looking at part 4
 2. Delved into how we're going to distribute work
