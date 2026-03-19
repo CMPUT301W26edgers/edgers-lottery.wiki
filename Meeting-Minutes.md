@@ -1,3 +1,13 @@
+March 18, 2026
+1. Check editted user stories on website
+2. Tamu feedback: Handle phone number better. has to be numbers, 10 digits total
+3. Tony feedback: Waitlist only displays amount of entrants within waitlist, it becomes a privacy leakage issue if you show the users.
+4. Faiyaz feedback: Rerun lottery if somebody declines, have to show users who accepted, declined, and are on waiting list
+5. Joseph feedback: Go back from admin to home, blur the slider once you turn it off.
+6. Nathan feedback: Just have the QR code there, don't have a button to generate one ya fool, show accepted, declined, invited users VISUAL POSTER DID NOT WORK.
+7. Jay feedback: Show up to lab
+Demo for part 4 is way more formal, demo the main things about the demo, WOW factor must be in there. Way to track user story changes.
+Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
 March 16, 2026
 1. Started looking at part 4
 2. Delved into how we're going to distribute work
