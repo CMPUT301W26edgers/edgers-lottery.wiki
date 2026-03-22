@@ -1,3 +1,9 @@
+March 21, 2026
+1. Confirmed the new user stories and editted/added the user stories
+2. Assigned all tasks and assessed priorites
+
+Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
+
 March 18, 2026
 1. Check editted user stories on website
 2. Tamu feedback: Handle phone number better. has to be numbers, 10 digits total
@@ -7,6 +13,7 @@ March 18, 2026
 6. Nathan feedback: Just have the QR code there, don't have a button to generate one ya fool, show accepted, declined, invited users VISUAL POSTER DID NOT WORK.
 7. Jay feedback: Show up to lab
 Demo for part 4 is way more formal, demo the main things about the demo, WOW factor must be in there. Way to track user story changes.
+
 Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
 
 March 16, 2026
