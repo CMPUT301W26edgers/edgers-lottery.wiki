@@ -1,6 +1,7 @@
 March 25, 2026
 
 User stories discussion with Hamid, previous feedbacks have been addressed and implemented
+
 Hamid's critique
 1. He is not sure if we could do the WOW Factor/Features
 2. He thought it was going to be a lot of work especially for Jay
