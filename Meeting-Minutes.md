@@ -1,3 +1,13 @@
+March 25, 2026
+User stories discussion with Hamid, previous feedbacks have been addressed and implemented
+
+Hamid's critique
+1. He is not sure if we could do the WOW Factor/Features
+2. He thought it was going to be a lot of work especially for Jay
+3. Need to fix search or filter bar
+
+Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
+
 March 21, 2026
 1. Confirmed the new user stories and editted/added the user stories
 2. Assigned all tasks and assessed priorites
