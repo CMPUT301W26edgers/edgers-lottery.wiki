@@ -1,5 +1,9 @@
 April 1, 2026
 
+Completing user stories before mandatory lab meeting.
+
+Last user stories discussion with Hamid before the presentation.
+
 
 
 - Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
