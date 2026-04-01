@@ -2,9 +2,15 @@ April 1, 2026
 
 Completing user stories before mandatory lab meeting.
 
-Last user stories discussion with Hamid before the presentation.
+Last user stories discussion with Hamid before the presentation. 
 
-
+1. Previous bugs have been fixed
+2. emphasis on the comment system in the demo
+3. trying to talk to Hamid giving us WOW Factors points
+4. UML structures not connected to each other (use Prezi)
+5. UI looks too simple for Hamid
+6. 3 minutes for real presentation, you want to sell the best parts of our app, how to create an account, how to make an event, how to join an event, show the profile images especially
+7. prepare a tiktok video in case if everything goes wrong
 
 - Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
 
