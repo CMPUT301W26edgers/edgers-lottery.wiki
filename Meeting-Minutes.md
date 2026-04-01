@@ -1,3 +1,9 @@
+April 1, 2026
+
+
+
+- Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
+
 March 25, 2026
 
 User stories discussion with Hamid, previous feedbacks have been addressed and implemented
@@ -7,13 +13,13 @@ Hamid's critique
 2. He thought it was going to be a lot of work especially for Jay
 3. Need to fix search or filter bar
 
-Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
+- Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
 
 March 21, 2026
 1. Confirmed the new user stories and editted/added the user stories
 2. Assigned all tasks and assessed priorites
 
-Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
+- Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
 
 March 18, 2026
 1. Check editted user stories on website
@@ -25,7 +31,7 @@ March 18, 2026
 7. Jay feedback: Show up to lab
 Demo for part 4 is way more formal, demo the main things about the demo, WOW factor must be in there. Way to track user story changes.
 
-Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
+- Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz
 
 March 16, 2026
 1. Started looking at part 4
