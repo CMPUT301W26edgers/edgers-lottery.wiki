@@ -1,5 +1,8 @@
 # Developed UML diagrams for all major classes and activities. The diagrams illustrate where each component connects to other parts of the system, while intentionally omitting incoming connections to maintain modularity, scalability, and improved readability.
 
+### AdminModule
+![AdminModule](https://github.com/user-attachments/assets/66c7f56d-d684-4c99-9a1d-1dfb0ba771f9)
+
 ### EventEntrantOrganizer
 ![EventEntrantOrganizer](https://github.com/user-attachments/assets/6584e8f7-357d-452b-806d-1e66e8649a2e)
 
