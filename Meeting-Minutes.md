@@ -4,9 +4,11 @@ April 6, 2026
 3. Updating screens, uml, storyboards
 - Attendance: Tamu, Tony, Joseph, Faiyaz, Jay, (Nathan?)
 
+
 April 5, 2026
 1. We reconvened mid-long weekend to go over updates and see the work done
 - Attendance: Nathan, Tamu, Tony, Joseph, Faiyaz, Jay
+
 
 April 1, 2026
 
