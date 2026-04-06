@@ -15,10 +15,10 @@
 ### AdminHomeActivity
 ![AdminHomeActivity](https://github.com/user-attachments/assets/bce449c4-dc1c-4825-9f7d-ac8de18cb92a)
 
-### ProfileActivity
+### ProfileActivity!
 ![ProfileActivity](https://github.com/user-attachments/assets/643cb310-a496-4519-9275-957048dc8927)
 
-### OrganizerListActivity
+### OrganizerListActivity!
 ![OrganizerListActivity](https://github.com/user-attachments/assets/7ae4de8f-8226-4863-8aa6-3bbb80b9d702)
 
 ### NewUserActivity
@@ -31,7 +31,8 @@
 ![StartActivity](https://github.com/user-attachments/assets/a441df35-fda0-415c-9c86-4e4d643b46f0)
 
 ### EventDetailsActivity
-![EventDetailsActivity](https://github.com/user-attachments/assets/3be11f3e-a07c-43f5-8cf9-7fbb94c665b3)
+![EventDetailsActivity](https://github.com/user-attachments/assets/165142cf-6ff2-4a74-a48d-8d44d3d55027)
+
 
 ### EventHistoryActivity
 ![EventHistoryActivity](https://github.com/user-attachments/assets/f9e2b589-9933-4f9b-99d7-d2f38884a1f8)
