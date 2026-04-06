@@ -1,7 +1,7 @@
 # Developed UML diagrams for all major classes and activities. The diagrams illustrate where each component connects to other parts of the system, while intentionally omitting incoming connections to maintain modularity, scalability, and improved readability.
 
 ### EventEntrantOrganizer
-![EventEntrantOrganizer](https://github.com/user-attachments/assets/0de5cac4-440e-42b3-8d32-01beda667fa2)
+![EventEntrantOrganizer](https://github.com/user-attachments/assets/6584e8f7-357d-452b-806d-1e66e8649a2e)
 
 ### EventWaitlistTab
 ![EventWaitlistTab](https://github.com/user-attachments/assets/85381c84-e27d-4bd5-a8ba-3deb7b182847)
