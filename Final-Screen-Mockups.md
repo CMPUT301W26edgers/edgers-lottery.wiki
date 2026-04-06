@@ -1,4 +1,4 @@
-![Screenshot_20260406_163252_edgers-lottery](https://github.com/user-attachments/assets/a2f2d2ad-b588-4f10-9e81-d21fe9fde37b)
+![Screenshot_20260406_163252_edgers-lottery](width="200" https://github.com/user-attachments/assets/a2f2d2ad-b588-4f10-9e81-d21fe9fde37b)
 ![Screenshot_20260406_163252_edgers-lottery](https://github.com/user-attachments/assets/a2f2d2ad-b588-4f10-9e81-d21fe9fde37b)
 ![Screenshot_20260406_163252_edgers-lottery](https://github.com/user-attachments/assets/a2f2d2ad-b588-4f10-9e81-d21fe9fde37b)
 ![Screenshot_20260406_163300_edgers-lottery](https://github.com/user-attachments/assets/e4930956-21b4-4c91-961d-9eb09878b74b)
