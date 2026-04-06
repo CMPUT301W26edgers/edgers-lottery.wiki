@@ -683,4 +683,375 @@ Please see this file to view the CRC Cards: [CMPUT 301-CRC Cards.pdf](https://gi
 | Navigate to EventDetailsActivity when an event is clicked | EventDetailsActivity |
 | Navigate back to the previous screen on back button click | |
 
+### AdminHomeActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display the admin home screen with navigation menu items | User |
+| Load and display the admin's profile image, username, and user ID from Firestore | FirebaseFirestore |
+| Navigate to OrganizerListActivity on organizer list click | FirebaseAuth |
+| Navigate to AdminEventListActivity on events list click | OrganizerListActivity |
+| Navigate to AdminImagesViewActivity on images click | AdminEventListActivity |
+| Navigate to AdminUserListActivity on user list click | AdminImagesViewActivity |
+| Navigate to AdminNotificationLogActivity on export notifications click | AdminUserListActivity |
+| Navigate to HomeActivity on home button or back button click | AdminNotificationLogActivity |
+| Navigate to QrScannerActivity on QR button click | HomeActivity |
+| Navigate to ProfileActivity on profile button click | QrScannerActivity |
+| | ProfileActivity |
+| | Glide |
+
+### AdminImageFullscreenActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a single image fullscreen using a URL passed via Intent | Glide |
+| Dismiss the activity on image click | |
+
+### AdminImagesViewActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display all images from Firebase Storage in a grid RecyclerView | AdminImagesViewAdapter |
+| Fetch all profile images from Firebase Storage | FirebaseStorage |
+| Fetch all event images from Firebase Storage | |
+| Show a Toast on image fetch failure | |
+| Navigate back to the previous screen on back button click | |
+
+### AdminNotificationLogActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of users who have notification logs | User |
+| Fetch all notification document IDs from Firestore | UserListAdapter |
+| Cross-reference notification IDs with user documents to populate the list | NotificationLogAdapter |
+| Show a dialog with a user's chronological notification history on row click | FirebaseFirestore |
+| Render notification log entries in a dialog using NotificationLogAdapter | |
+| Show a Toast on data fetch failure or empty results | |
+| Navigate back to the previous screen on back button click | |
+
+### AdminUserListActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of all non-admin users from Firestore | User |
+| Fetch all non-admin users from the Firestore users collection | UserListAdapter |
+| Delete a user document from Firestore by ID | FirebaseFirestore |
+| Refresh the user list after a deletion | |
+| Navigate back to the previous screen on back button click | |
+
+### AdminUserProfileActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display detailed profile information for a selected user | User |
+| Fetch a user document from Firestore by ID passed via Intent | FirebaseFirestore |
+| Display the user's profile image using Glide with a fallback avatar | Glide |
+| Navigate back to the previous screen on back button click | |
+
+### CheckoutActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Navigate to HomeActivity on home button click | HomeActivity |
+| Navigate to QrScannerActivity on QR button click | QrScannerActivity |
+| Navigate to ProfileActivity on profile button click | ProfileActivity |
+
+### CreateEditEventActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a form for creating or editing an event | CurrentUser |
+| Load existing event data from Firestore when editing | ImageService |
+| Validate form fields before creating or saving an event | FirebaseFirestore |
+| Create a new event document in Firestore | FirebaseAuth |
+| Save edits to an existing event document in Firestore | OrganizerHomeActivity |
+| Delete an event document from Firestore | OrganizerEventsListActivity |
+| Upload an event poster image via ImageService | EventDetailsOrganizer |
+| Show a date picker with validation for event and registration deadline fields | EventWaitlistTab |
+| Toggle entrant capacity slider based on waitlist switch | EventEntrantOrganizer |
+| Promote the current user to organizer role if not already one | EventCommentsOrganizer |
+| Navigate to EventDetailsOrganizer, EventWaitlistTab, EventEntrantOrganizer, EventCommentsOrganizer, and OrganizerWaitlistMapActivity | OrganizerWaitlistMapActivity |
+| Show confirmation dialogs before saving or deleting an event | Glide |
+| Display a selected image using Glide | HomeActivity |
+| Navigate back to OrganizerHomeActivity or HomeActivity on back button click | |
+
+### EditProfileFragment
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a dialog with editable profile fields pre-populated with current user data | User |
+| Validate that the phone number is exactly 10 digits before saving | CurrentUser |
+| Delegate confirmed profile edits to EditProfileDialogListener | FirebaseFirestore |
+| Persist updated user fields to Firestore via EditProfileDialogListener default method | EditProfileDialogListener |
+| Update the global CurrentUser instance on successful save | |
+
+### EventCommentsActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of comments for a given event | Comment |
+| Load comments from Firestore via CommentService on resume | CommentArrayAdapter |
+| Post a new comment via CommentService | CommentService |
+| Delete a comment via CommentService on long-press if the user is an admin | CurrentUser |
+| Fetch and display a commenter's profile in a dialog on long-press | FirebaseFirestore |
+| Display the commenter's profile image using Glide | Glide |
+| Navigate back to the previous screen on back button click | |
+
+### EventCommentsOrganizer
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of comments for a given event | Comment |
+| Load comments from Firestore via CommentService on resume | OrganizerCommentArrayAdapter |
+| Post a new comment via CommentService | CommentService |
+| Delete a comment via CommentService on long-press | CurrentUser |
+| Navigate to EventDetailsOrganizer on detail button click | FirebaseFirestore |
+| Navigate to EventWaitlistTab on waitlist button click | EventDetailsOrganizer |
+| Navigate to EventEntrantOrganizer on entrant button click | EventWaitlistTab |
+| Navigate to CreateEditEventActivity on edit button click | EventEntrantOrganizer |
+| Navigate back to the previous screen on back button click | CreateEditEventActivity |
+
+### EventDetailsActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display event details including name, description, date, location, capacity, and poster | Event |
+| Load event data from Firestore by event ID passed via Intent | User |
+| Allow the current user to join the event waitlist | CurrentUser |
+| Allow the current user to leave the event waitlist | CommentService |
+| Allow the current user to accept or decline a pending private invite | NotificationService |
+| Request and retrieve device GPS coordinates before joining the waitlist | FirebaseFirestore |
+| Update the waitlist array in Firestore after join or leave | EventArrayAdapter |
+| Send a waitlist joined notification via NotificationService | EventCommentsActivity |
+| Display a confirmation dialog and delete the event and its comments if the user is an admin | Glide |
+| Display a dialog listing all current waitlist members | FusedLocationProviderClient |
+| Navigate to EventCommentsActivity on comments button click | |
+| Navigate back to the previous screen on back button click | |
+
+### EventDetailsOrganizer
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display event details including name, description, capacity, countdown, and poster | LotteryService |
+| Load event data from Firestore by event ID passed via Intent | NotificationService |
+| Generate and display a QR code for public events | FirebaseFirestore |
+| Show the invite UI for private events | EventWaitlistTab |
+| Display a dialog listing all invited users | EventEntrantOrganizer |
+| Invite a user to a private event by email via Firestore lookup | CreateEditEventActivity |
+| Send a private event invite notification via NotificationService | EventCommentsOrganizer |
+| Run the lottery via LotteryService on button click | OrganizerWaitlistMapActivity |
+| Navigate to EventWaitlistTab, EventEntrantOrganizer, CreateEditEventActivity, EventCommentsOrganizer, and OrganizerWaitlistMapActivity | Glide |
+| Reload event data from Firestore on every resume | |
+| Navigate back to the previous screen on back button click | |
+
+### EventEntrantOrganizer
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of entrants for a given event in a RecyclerView | WaitlistUser |
+| Verify the current user is the organizer or a co-organizer before loading data | WaitlistAdapter |
+| Load and display AllInvitedUsers, declinedUsers, and accepted entrants from Firestore | FirebaseFirestore |
+| Filter the displayed list by all invited, declined, or accepted entrants | FirebaseAuth |
+| Move a user from AllInvitedUsers to declinedUsers in Firestore | EventDetailsOrganizer |
+| Assign an entrant as a co-organizer via a confirmation dialog | EventWaitlistTab |
+| Add the co-organizer to the event's coOrganizers array in Firestore | CreateEditEventActivity |
+| Set isOrganizer to true on the promoted user's Firestore document | EventCommentsOrganizer |
+| Remove the promoted co-organizer from the event's waitingList in Firestore | OrganizerWaitlistMapActivity |
+| Navigate to EventDetailsOrganizer, EventWaitlistTab, CreateEditEventActivity, EventCommentsOrganizer, and OrganizerWaitlistMapActivity | |
+| Navigate back to the previous screen on back button click | |
+
+### EventHistoryActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of events the current user is involved in | Event |
+| Fetch all events from Firestore and filter locally by user participation | EventHistoryAdapter |
+| Check if the current user appears in an event's waiting, invited, or entrant lists | CurrentUser |
+| Refresh event history on every resume | FirebaseFirestore |
+| Navigate back to the previous screen on back button click | User |
+
+### EventUserChoice
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display event details and poster for a pending invitation | Event |
+| Load event data from Firestore by event ID passed via Intent | User |
+| Redirect the user if they have already accepted the invitation | CurrentUser |
+| Add the current user to the event's entrants list in Firestore on accept | NotificationService |
+| Remove the current user from the invited list in Firestore on accept | FirebaseFirestore |
+| Remove the current user from the invited list and add to declinedUsers in Firestore on decline | EventArrayAdapter |
+| Send a cancelled notification via NotificationService on decline | Glide |
+| Show a confirmation dialog before processing a decline | |
+| Navigate back to the previous screen on back button click | |
+
+### EventWaitlistTab
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display the waitlist for a given event in a RecyclerView | WaitlistUser |
+| Load the waitlist from Firestore in real-time via snapshot listener | WaitlistAdapter |
+| Remove a user from the waitlist in Firestore | NotificationService |
+| Search for users by name, email, or phone to invite to the waitlist | FirebaseFirestore |
+| Invite a selected user to the waitlist in Firestore for private events | EventDetailsOrganizer |
+| Show a confirmation dialog and assign a waitlister as co-organizer on long-press | EventEntrantOrganizer |
+| Add the co-organizer to the event's coOrganizers array in Firestore | CreateEditEventActivity |
+| Set isOrganizer to true on the promoted user's Firestore document | EventCommentsOrganizer |
+| Remove the promoted co-organizer from the waitingList in Firestore | OrganizerWaitlistMapActivity |
+| Send a co-organizer invite notification via NotificationService | |
+| Send a waitlist update notification to all waitlisters via NotificationService | |
+| Navigate to EventDetailsOrganizer, EventEntrantOrganizer, CreateEditEventActivity, EventCommentsOrganizer, and OrganizerWaitlistMapActivity | |
+| Navigate back to the previous screen on back button click | |
+
+### ExportNotificationsActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display the current user's notifications in a RecyclerView | AppNotification |
+| Attach a real-time Firestore snapshot listener for the user's notification document | NotificationAdapter |
+| Mark all notifications as read in Firestore when the screen is opened | CurrentUser |
+| Delete a notification from Firestore and the list on swipe-left | FirebaseFirestore |
+| Show an empty state view when the notification list is empty | |
+| Detach the Firestore snapshot listener when the activity stops | |
+| Navigate back to the previous screen on back button click | |
+
+### FilterEventsFragment
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a dialog with filter options for capacity and availability date range | EditFilterDialogListener |
+| Show a date picker for availability start and end date fields | |
+| Delegate confirmed filter values to EditFilterDialogListener | |
+
+### HomeActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of all events fetched from Firestore | Event |
+| Display events in a swipeable carousel view | EventArrayAdapter |
+| Filter displayed events by capacity and date range via FilterEventsFragment | EventCarouselAdapter |
+| Filter displayed events by search query against name and description | CurrentUser |
+| Load all events from Firestore and populate the list and carousel adapters | FirebaseFirestore |
+| Navigate to EventDetailsActivity when an event is clicked or swiped right | EventDetailsActivity |
+| Navigate to ProfileActivity on profile button click | ProfileActivity |
+| Navigate to QrScannerActivity on QR button click | QrScannerActivity |
+| Navigate to ExportNotificationsActivity on notifications button click | ExportNotificationsActivity |
+| Navigate to EventHistoryActivity on history button click | EventHistoryActivity |
+| Navigate to OrganizerHomeActivity on organizer button click if already an organizer | OrganizerHomeActivity |
+| Navigate to CreateEditEventActivity on organizer button click if not yet an organizer | CreateEditEventActivity |
+| Navigate to AdminHomeActivity on admin button click if user is an admin | AdminHomeActivity |
+| Show a welcome toast when the user is loaded | FilterEventsFragment |
+| Toggle between list view and carousel view | |
+
+### LoginActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display email and password input fields for login | FirebaseAuth |
+| Validate that email and password fields are not empty | StartActivity |
+| Authenticate the user via Firebase Authentication | NewUserActivity |
+| Navigate to StartActivity on successful login | |
+| Navigate to NewUserActivity on create account button click | |
+| Show a Toast on login success or failure | |
+
+### NewUserActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display input fields for first name, last name, email, and password | User |
+| Validate that all input fields are not empty before registering | CurrentUser |
+| Create a new Firebase Authentication account with the ENTRANT role | FirebaseAuth |
+| Save a new User document to Firestore after successful registration | FirebaseFirestore |
+| Set the global CurrentUser instance after successful registration | HomeActivity |
+| Navigate to HomeActivity after successful registration | LoginActivity |
+| Navigate to LoginActivity on login button click | |
+| Show a Toast on registration success or failure | |
+
+### OrganizerEventsListActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of events the current user owns or co-organizes | Event |
+| Fetch events where the current user is the organizer from Firestore | EventArrayAdapter |
+| Fetch events where the current user is a co-organizer from Firestore | FirebaseFirestore |
+| Merge both query results while preventing duplicates | FirebaseAuth |
+| Filter the displayed events list by name or description via search query | EventDetailsOrganizer |
+| Navigate to EventDetailsOrganizer when an event is clicked | |
+| Navigate back to the previous screen on back button click | |
+
+### OrganizerHomeActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display the organizer's name, username, and profile image | User |
+| Load the organizer's profile data from Firestore | CurrentUser |
+| Display profile image using Glide with a fallback avatar | FirebaseFirestore |
+| Navigate to CreateEditEventActivity on create event button click | FirebaseAuth |
+| Navigate to OrganizerEventsListActivity on events list button click | CreateEditEventActivity |
+| Show a confirmation dialog before navigating back to HomeActivity | OrganizerEventsListActivity |
+| Navigate to HomeActivity on confirmed back button click | HomeActivity |
+| | Glide |
+
+### OrganizerListActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of all organizer accounts from Firestore | User |
+| Fetch all users with the organizer role from Firestore | OrganizerListAdapter |
+| Delete an organizer document from Firestore by ID | FirebaseFirestore |
+| Refresh the organizer list after a deletion | |
+| Navigate back to the previous screen on back button click | |
+
+### OrganizerWaitlistMapActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a Google Map with location markers for all waitlisted entrants | FirebaseFirestore |
+| Attach a real-time Firestore snapshot listener to the event's waitingList | EventDetailsOrganizer |
+| Parse user coordinates from the waitingList and place markers on the map | EventWaitlistTab |
+| Auto-zoom the camera to fit all markers within the map bounds | EventEntrantOrganizer |
+| Clear and redraw markers on real-time waitlist updates | CreateEditEventActivity |
+| Navigate to EventDetailsOrganizer, EventWaitlistTab, EventEntrantOrganizer, and CreateEditEventActivity | |
+| Navigate back to the previous screen on back button click | |
+
+### ProfileActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display the current user's profile fields including name, username, email, phone, location, and description | User |
+| Load and display the current user's profile image using Glide with a fallback avatar | CurrentUser |
+| Open EditProfileFragment dialog on edit button click | ImageService |
+| Persist updated profile fields to Firestore via EditProfileDialogListener | FirebaseFirestore |
+| Update the global CurrentUser instance after a profile edit | FirebaseAuth |
+| Upload a selected profile image via ImageService on image picker result | EditProfileFragment |
+| Show a confirmation dialog and delete the user's Firestore document and Auth account | HomeActivity |
+| Clear CurrentUser and navigate to NewUserActivity after account deletion | QrScannerActivity |
+| Sign out the current user and navigate to LoginActivity on sign-out | NewUserActivity |
+| Navigate to HomeActivity on home button click | LoginActivity |
+| Navigate to QrScannerActivity on QR button click | Glide |
+
+### QrScannerActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a continuous QR code scanner using the ZXing library | EventDetailsActivity |
+| Request camera permission at runtime if not already granted | |
+| Pause the scanner and show an action panel on successful scan | |
+| Navigate to EventDetailsActivity with the scanned event ID on confirm | |
+| Resume scanning and clear the scanned result on scan again button click | |
+| Pause the scanner when the activity backgrounds and resume on foreground | |
+| Navigate back to the previous screen on back button click | |
+
+### StartActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Check Firebase Authentication state on app launch | User |
+| Fetch the current user's role from Firestore | CurrentUser |
+| Set the global CurrentUser instance after loading from Firestore | FirebaseAuth |
+| Navigate to AdminHomeActivity if the user's role is ADMIN | FirebaseFirestore |
+| Navigate to HomeActivity for all other authenticated users | AdminHomeActivity |
+| Navigate to LoginActivity if the user has signed in before but is not authenticated | HomeActivity |
+| Navigate to NewUserActivity if the user has never signed in | LoginActivity |
+| Persist the has_signed_in_before flag to SharedPreferences | NewUserActivity |
+
 
