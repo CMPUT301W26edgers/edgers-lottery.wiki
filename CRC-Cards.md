@@ -385,3 +385,302 @@ Please see this file to view the CRC Cards: [CMPUT 301-CRC Cards.pdf](https://gi
 | Export enrolled entrant list as CSV           | Event, User    |
 | Provide downloadable file to organizer        | —              |
 
+----------------------------------------------------------------------------------
+
+### AdminImagesViewAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate image item layout for RecyclerView | RecyclerView |
+| Bind image URL data to ImageView using Glide | Glide |
+| Display images in a grid/list format | ImageView |
+| Handle click to open image in fullscreen view | AdminImageFullscreenActivity |
+| Pass image URL via Intent to fullscreen activity | Intent |
+| Handle long-click to trigger delete confirmation dialog | AlertDialog |
+| Delete image from Firebase Storage | StorageReference |
+| Remove deleted image from dataset and update UI | RecyclerView |
+| Show success/failure messages for deletion | Toast |
+
+### AdminImagesViewAdapter.ViewHolder
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Hold reference to ImageView for each item | ImageView |
+| Bind view components from layout | View |
+
+### AppNotification
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Store user ID associated with notification | Timestamp |
+| Store event ID associated with notification | Timestamp |
+| Store event name for display purposes | Timestamp |
+| Store notification type (SELECTED, NOT_SELECTED, JOINED_WAITLIST) | Timestamp |
+| Track creation time of notification | Timestamp |
+| Track read/unread status of notification | Timestamp |
+| Provide getters and setters for all fields | Timestamp |
+| Initialize default timestamp and unread state on creation | Timestamp |
+
+### Comment
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Store unique comment ID | None |
+| Store user ID associated with comment | None |
+| Store event ID associated with comment | None |
+| Store comment text content | None |
+| Store timestamp of comment | None |
+| Provide getters and setters for all fields | None |
+
+### CommentArrayAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate comment item layout for ListView | LayoutInflater |
+| Bind Comment data to view components | Comment |
+| Display comment text content | TextView |
+| Display comment timestamp | TextView |
+| Fetch username and profile image from Firestore using user ID | FirebaseFirestore |
+| Load profile images into ImageView using Glide | Glide |
+| Display default profile image if none exists | ImageView |
+| Show username in UI | TextView |
+| Determine if current user owns the comment | CurrentUser |
+| Display delete button for owned comments | ImageButton |
+| Handle delete button click with confirmation dialog | AlertDialog |
+| Delete comment via service call | CommentService |
+| Remove comment from adapter and refresh UI | ArrayAdapter |
+
+### CurrentUser
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Store the current authenticated User instance in memory | User |
+| Provide access to the current User instance | User |
+| Clear the current User instance on logout | None |
+| Retrieve current user's UID from Firebase Authentication | FirebaseAuth |
+
+### Event
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Store unique Firestore event ID | User |
+| Store display name of event | None |
+| Store event description | None |
+| Store date and time of event | None |
+| Store event location | None |
+| Store organizer's Firestore ID | None |
+| Store maximum entrant capacity | None |
+| Store registration start and end dates | None |
+| Store URI for event poster image | None |
+| Maintain list of users on waiting list | User |
+| Maintain list of invited users | User |
+| Maintain list of all invited users | User |
+| Maintain list of confirmed entrants | User |
+| Maintain list of declined users | User |
+| Track whether location enforcement is required | None |
+| Provide getters and setters for all fields | None |
+
+### EventArrayAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate or recycle event item layout for ListView | LayoutInflater |
+| Bind Event data to view components | Event |
+| Display event name | TextView |
+| Display event date in formatted style | TextView |
+| Display registration end status with countdown | TextView |
+| Display event poster image with placeholder | ImageView, Glide |
+| Fetch organizer name asynchronously from Firestore using organizer ID | FirebaseFirestore, User |
+| Handle missing or null data gracefully (event name, date, organizer, poster) | None |
+
+### EventCarouselAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate card layout for RecyclerView | LayoutInflater |
+| Bind Event data to carousel card views | Event |
+| Display event poster image with placeholder | ImageView, Glide |
+| Display event name | TextView |
+| Display event date | TextView |
+| Display event location | TextView |
+| Display registration end countdown | TextView |
+| Display open/full status based on capacity and entrants | TextView |
+| Fetch organizer name asynchronously from Firestore | FirebaseFirestore, User |
+| Update adapter dataset with new events | RecyclerView |
+
+### EventHistoryAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate RecyclerView row for event history | LayoutInflater |
+| Bind event name and user status to row | Event |
+| Determine current user's status (Accepted, Selected, In waitlist, Rejected, Pending Invite) | Event, User |
+| Color-code status labels | TextView, Android Color |
+| Navigate to EventUserChoice or EventDetailsActivity based on status | Intent, Context, EventUserChoice, EventDetailsActivity |
+| Check if user exists in specific event lists | ArrayList<User> |
+
+### NotificationAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate RecyclerView rows for notifications | LayoutInflater |
+| Bind notification message based on type | AppNotification |
+| Calculate and display relative time (e.g., "Just now", "2 hours ago") | Date, System.currentTimeMillis |
+| Toggle unread indicator visibility | View, Android UI |
+| Hold references to notification UI components to avoid repeated lookups | ViewHolder, TextView, View |
+
+### NotificationLogAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate ListView rows for raw notification logs | LayoutInflater |
+| Bind data from Firestore map to UI components | Map<String, Object> |
+| Display event name, type, timestamp, and read/unread status | TextView, com.google.firebase.Timestamp |
+| Color-code status dynamically (green for read, red for unread) | Color, Android UI |
+| Make rows unclickable to act as read-only display cards | View |
+
+### OrganizerCommentArrayAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate ListView rows for organizer comment management | LayoutInflater |
+| Bind comment text, timestamp, username, and profile image | Comment, TextView, ImageView |
+| Fetch user info asynchronously from Firestore | FirebaseFirestore |
+| Load and display profile images with Glide | Glide |
+| Always display delete button with confirmation dialog | ImageButton, AlertDialog |
+| Remove comment on deletion and refresh adapter | CommentService, ArrayAdapter methods |
+
+### OrganizerListAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Inflate or recycle ListView rows for organizers | LayoutInflater |
+| Display organizer name and profile image | TextView, ImageView |
+| Load profile images with Glide and provide placeholder fallback | Glide, default_avatar drawable |
+| Show delete button with confirmation dialog | ImageButton, AlertDialog |
+| Trigger organizer removal via OrganizerListActivity | OrganizerListActivity, removeOrganizer method |
+
+### User Model Overview
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `id` | String | Firestore document ID (unique) |
+| `name` | String | Full name of the user |
+| `email` | String | Email address |
+| `phone` | String | Phone number (nullable, defaults to empty string) |
+| `description` | String | Optional bio or description |
+| `location` | String | Optional location |
+| `username` | String | Display username |
+| `role` | String | User role: ENTRANT, ORGANIZER, or ADMIN |
+| `profileImage` | String | URL to profile image |
+| `isOrganizer` | boolean | Flag if the user is an organizer |
+| `latitude` | Double | Latitude coordinate (optional) |
+| `longitude` | Double | Longitude coordinate (optional) |
+| `notificationsEnabled` | boolean | Opt-in for notifications (default true) |
+
+**Notes:**
+- Serializable to allow passing between activities.
+- `get` methods return safe defaults (e.g., empty strings) if fields are null.
+- Role enum `Role { USER, ADMIN }` exists for internal reference.
+
+### UserListAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of User objects in a ListView | User |
+| Load and display user profile images using Glide with a fallback avatar | AdminUserListActivity |
+| Show a delete confirmation dialog before removing a user | AdminUserProfileActivity |
+| Delegate user deletion to AdminUserListActivity | Glide |
+| Navigate to AdminUserProfileActivity on row click in interactive mode | |
+| Hide delete button and disable clicks in read-only mode | |
+
+### WaitlistAdapter
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of WaitlistUser objects in a RecyclerView | WaitlistUser |
+| Load and display user profile images using Glide with a fallback avatar | OnRemoveClickListener |
+| Dispatch remove button click events to OnRemoveClickListener | OnLongClickListener |
+| Dispatch long-press events to OnLongClickListener when provided | Glide |
+| Bind user name and profile image to each row view | |
+
+### WaitlistUser
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Store the Firestore user ID of a waitlisted user | |
+| Store the display name of a waitlisted user | |
+| Store the profile image of a waitlisted user | |
+| Provide read access to userId, name, and profileImage via getters | |
+
+### CommentCallback (interface)
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Define a callback contract for receiving a list of Comment objects asynchronously | Comment |
+
+### CommentService
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Add a new comment with a timestamp to Firestore | Comment |
+| Fetch all comments for a given event from Firestore | CommentCallback |
+| Fetch all comments in Firestore for admin use | CurrentUser |
+| Delete a comment if the current user is its owner | FirebaseFirestore |
+| Delete a comment if the current user is the organizer of the associated event | |
+| Delete a comment if the current user is an admin | |
+| Delete all comments associated with a given event | |
+| Show a Toast for success, failure, or unauthorized delete attempts | |
+
+### ImageService
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Upload a profile image to Firebase Storage | FirebaseAuth |
+| Save a profile image download URL to the user's Firestore document | FirebaseStorage |
+| Upload an event poster image to Firebase Storage | FirebaseFirestore |
+| Save an event poster download URL to the event's Firestore document | |
+| Show a Toast for success or failure of upload operations | |
+
+### LotteryCallback (interface)
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Define a callback contract for receiving the result of a lottery operation asynchronously | |
+
+### LotteryService
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Fetch event data from Firestore to run the lottery | Event |
+| Calculate remaining capacity based on invited and confirmed users | User |
+| Randomly sample users from the waitlist up to remaining capacity | LotteryCallback |
+| Update the invited and waiting lists in Firestore after the lottery | NotificationService |
+| Trigger lottery result notifications via NotificationService | FirebaseFirestore |
+| Return early with a message if the event is full or waitlist is empty | |
+| Dispatch lottery outcome via LotteryCallback | |
+
+### NotificationService
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Append lottery result notifications to selected and rejected users' Firestore documents | User |
+| Append a waitlist joined notification to a user's Firestore document | WaitlistUser |
+| Append a private event invite notification to a user's Firestore document | FirebaseFirestore |
+| Append a cancelled invitation notification to a user's Firestore document | |
+| Append a waitlist update notification to all users on the waitlist | |
+| Append a co-organizer invite notification to a user's Firestore document | |
+| Check if a user has notifications enabled before writing | |
+| Build and write a notification entry map to Firestore | |
+
+### AdminEventListActivity
+
+| Responsibilities | Collaborators |
+|-----------------|---------------|
+| Display a list of all events fetched from Firestore | Event |
+| Fetch all events from the Firestore events collection | EventArrayAdapter |
+| Refresh the event list on every resume | FirebaseFirestore |
+| Navigate to EventDetailsActivity when an event is clicked | EventDetailsActivity |
+| Navigate back to the previous screen on back button click | |
+
+
