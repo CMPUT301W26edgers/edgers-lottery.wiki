@@ -49,7 +49,7 @@
 ![EventDetailsOrganizer](https://github.com/user-attachments/assets/15b52f56-ad05-4f21-9615-f99a1d8e5034)
 
 ### CreateEditEventActivity
-![CreateEditEventActivity](https://github.com/user-attachments/assets/3643fb58-2b14-4d9a-8923-d76625aa1b0a)
+![CreateEditEventActivity](https://github.com/user-attachments/assets/a1f022d6-d8ce-4843-95c6-95c620ae4784)
 
 ### AdminHomeActivity
 ![AdminHomeActivity](https://github.com/user-attachments/assets/bce449c4-dc1c-4825-9f7d-ac8de18cb92a)
